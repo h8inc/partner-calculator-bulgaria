@@ -196,7 +196,7 @@ export default function App(){
   const oneIn=total>0.0001?Math.round(1/total).toLocaleString("bg"):null;
 
   const factors=[
-    ...(eduId!=="all"?[{l:"Висше (~35%)",p:pE*100}]:[]),
+    ...(eduId!=="all"?[{l:"Да има виш'у (~35%)",p:pE*100}]:[]),
     {l:`Ръст ≥ ${minHt} см`,p:pH*100},
     {l:`Доход ≥ ${minInc.toLocaleString("bg")} лв.`,p:pI*100},
     ...(exMar?[{l:`Несемеен (${(100-mr*100).toFixed(0)}% свободни)`,p:pM*100}]:[]),
@@ -267,7 +267,7 @@ export default function App(){
             </Sec>
             <Sec>
               <SecTitle>Образование</SecTitle>
-              <Chips opts={[{id:"all",label:"Всяко"},{id:"uni",label:"Висше"}]} val={eduId} set={setEduId}/>
+              <Chips opts={[{id:"all",label:"Всяко"},{id:"uni",label:"Да има виш'у"}]} val={eduId} set={setEduId}/>
             </Sec>
 
             <Sec>

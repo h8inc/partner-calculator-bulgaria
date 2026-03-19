@@ -183,7 +183,7 @@ export default function App(){
     ...(exKids?[{l:`Без деца (${(100-kr*100).toFixed(0)}%)`,p:pK*100}]:[]),
     ...(exSport?[{l:"Спортува (~12%)",p:12}]:[]),
     ...(exOb?[{l:"ИТМ < 25 (~62%)",p:62}]:[]),
-    ...(exEdu?[{l:"Висше (~40%)",p:40}]:[]),
+    ...(exEdu?[{l:"Да има виш'у (~40%)",p:40}]:[]),
     ...(kNoNails?[{l:"Без гел нокти (~60%)",p:pNails*100}]:[]),
     ...(kLowInsta?[{l:"< 500 followers (~55%)",p:pInsta*100}]:[]),
     ...(kNoSolar?[{l:"Без солариум (~80%)",p:pSolar*100}]:[]),
@@ -200,7 +200,7 @@ export default function App(){
           <div style={{maxWidth:"900px",margin:"0 auto",display:"flex",alignItems:"center",gap:"10px",flexWrap:"wrap"}}>
             <span style={{fontSize:"20px"}}>👑</span>
             <div>
-              <h1 style={{fontSize:"1rem",fontWeight:800,letterSpacing:"-0.02em",color:P.wh}}>Барби не живее в България™</h1>
+              <h1 style={{fontSize:"1rem",fontWeight:800,letterSpacing:"-0.02em",color:P.wh}}>Ще намериш ли своята жена мечта в България?</h1>
               <p style={{color:P.mut,fontSize:"0.68rem",marginTop:"1px"}}>НСИ 2024 · Eurostat 2022 · SIZE ME EU</p>
             </div>
             <span style={{marginLeft:"auto",fontSize:"0.55rem",background:P.pk,color:"#fff",padding:"2px 7px",borderRadius:"4px",fontWeight:700}}>BETA</span>
@@ -292,7 +292,7 @@ export default function App(){
               <SecTitle>Допълнителни критерии</SecTitle>
               <Checkbox label="Спортува редовно 💪" sub="~12% (Eurostat EHIS 2019)" on={exSport} set={setExSport}/>
               <Checkbox label="ИТМ < 25 🏋️" sub="~62% с нормален ИТМ (Eurostat 2022)" on={exOb} set={setExOb}/>
-              <Checkbox label="Висше образование 🎓" sub="~40% от жените (НСИ 2021)" on={exEdu} set={setExEdu}/>
+              <Checkbox label="Да има виш'у 🎓" sub="~40% от жените (НСИ 2021)" on={exEdu} set={setExEdu}/>
             </Sec>
 
             <Sec>
@@ -342,7 +342,7 @@ export default function App(){
                 <strong style={{color:P.wh}}>Доход:</strong> логнормален, медиана ~1 230 лв. (НСИ 2024).<br/>
                 <strong style={{color:P.wh}}>Гърди/талия:</strong> SIZE ME EU (μ=90/80).<br/>
                 <strong style={{color:P.wh}}>Деца:</strong> НСИ fertility 2021.<br/>
-                <strong style={{color:P.wh}}>Спорт:</strong> 12%. <strong style={{color:P.wh}}>ИТМ&lt;25:</strong> 62%. <strong style={{color:P.wh}}>Висше:</strong> 40%.<br/>
+                <strong style={{color:P.wh}}>Спорт:</strong> 12%. <strong style={{color:P.wh}}>ИТМ&lt;25:</strong> 62%. <strong style={{color:P.wh}}>Да има виш'у:</strong> 40%.<br/>
                 Независимо умножение.
               </div>
             </Collapsible>
